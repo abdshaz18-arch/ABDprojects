@@ -1,0 +1,6 @@
+{
+  "name": "Optima Arabia Dashboard",
+  "description": "Paper cup order quotation, dual-currency cost estimation, comparative invoice graphs & analytics statistics, sales pricing intelligence & KSA 5-year profit margin analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,76 @@
+import { Currency } from '../types';
+
+export const CURRENCIES: Currency[] = [
+  {
+    code: 'SAR',
+    name: 'Saudi Riyal',
+    symbol: 'SAR',
+    rate: 3.75, // 1 USD = 3.75 SAR (Fixed Peg)
+    flag: '🇸🇦',
+    decimals: 2,
+  },
+  {
+    code: 'USD',
+    name: 'US Dollar',
+    symbol: '$',
+    rate: 1.00,
+    flag: '🇺🇸',
+    decimals: 2,
+  },
+  {
+    code: 'AED',
+    name: 'UAE Dirham',
+    symbol: 'AED',
+    rate: 3.6725,
+    flag: '🇦🇪',
+    decimals: 2,
+  },
+  {
+    code: 'KWD',
+    name: 'Kuwaiti Dinar',
+    symbol: 'KWD',
+    rate: 0.3075,
+    flag: '🇰🇼',
+    decimals: 3,
+  },
+  {
+    code: 'QAR',
+    name: 'Qatari Riyal',
+    symbol: 'QAR',
+    rate: 3.64,
+    flag: '🇶🇦',
+    decimals: 2,
+  },
+  {
+    code: 'BHD',
+    name: 'Bahraini Dinar',
+    symbol: 'BHD',
+    rate: 0.376,
+    flag: '🇧🇭',
+    decimals: 3,
+  },
+  {
+    code: 'OMR',
+    name: 'Omani Rial',
+    symbol: 'OMR',
+    rate: 0.385,
+    flag: '🇴🇲',
+    decimals: 3,
+  },
+  {
+    code: 'EUR',
+    name: 'Euro',
+    symbol: '€',
+    rate: 0.92,
+    flag: '🇪🇺',
+    decimals: 2,
+  },
+  {
+    code: 'GBP',
+    name: 'British Pound',
+    symbol: '£',
+    rate: 0.785,
+    flag: '🇬🇧',
+    decimals: 2,
+  },
+];
